@@ -16,7 +16,7 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .binaryTarget(
                     name: "embed-sdk",
-                    url: "https://github.com/sumitmakkar/SwiftPackageManagerTesting/blob/main/embed-sdk.zip",
+                    url: "https://github.com/sumitmakkar/SwiftPackageManagerTesting/releases/tag/v1.0",
                     checksum: "3899f47b55bbe3d4d127b8b5b59badb1884b96f7bc4ae760e454b5fb78ef0b60"
                 )
 
